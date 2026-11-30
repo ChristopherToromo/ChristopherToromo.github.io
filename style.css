@@ -107,8 +107,7 @@ section { padding-block: clamp(3rem, 7vw, 5rem); border-top: 1px solid var(--rul
 /* Dashboards */
 .dashes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; }
 .dashes figure { margin: 0; }
-.dashes figure:first-child { grid-column: 1 / -1; }
-.dashes .shot img { aspect-ratio: auto; object-fit: initial; }
+.dashes .shot img { aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; }
 .dashes figcaption { font-size: 0.92rem; color: var(--muted); margin-top: 0.5rem; }
 .dash-links { margin-top: 1.5rem; }
 
@@ -123,8 +122,6 @@ section { padding-block: clamp(3rem, 7vw, 5rem); border-top: 1px solid var(--rul
 .skills h3 { font-size: 1.05rem; margin-bottom: 0.6rem; }
 .skills ul { list-style: none; padding: 0; margin: 0; color: var(--muted); }
 .skills li { padding: 0.15rem 0; }
-.edu { margin-top: 2.5rem; color: var(--muted); }
-.edu strong { color: var(--ink); }
 
 /* Contact */
 .contact { background: var(--ink); color: var(--paper); border-top: 0; }
@@ -149,3 +146,4 @@ footer { background: var(--ink); color: #8fa0a0; font-size: 0.88rem; padding-blo
   .top nav { display: none; }
   .skills { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 }
+.role h3 + ul { margin-top: 0.75rem; }
