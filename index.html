@@ -162,6 +162,36 @@
       </article>
 
       <article class="project">
+        <a class="shot" href="https://github.com/ChristopherToromo/kenya-bank-acquisition">
+          <img class="fit" src="img/kenya-bank-acquisition.jpg" alt="Expected profit per contact by look-alike score: digital outreach pays off from a score of 0.13, agent visits from 0.40" width="829" height="500" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3>Which unbanked Kenyans should a bank go after?</h3>
+          <p>16.7 million Kenyan adults have never had a bank account, even though most use mobile money. On FinAccess 2024, I built a customer acquisition model that scores how closely each prospect resembles current account holders, then picks the cheapest channel that pays off (SMS and app onboarding, or an agent visit) and sizes a national campaign by county. Adults whose accounts lapsed were never shown to the model, yet they score well above the never-banked, a sign it picks up the tendency to open an account and not just wealth. A randomised pilot design measures the assumed conversion rates before roll-out.</p>
+          <div class="result"><b>74%</b><span>lower cost per new account than untargeted agent visits</span></div>
+          <p class="tools">Python, LightGBM, out-of-fold scoring, survey weighting, power analysis, Streamlit. ROC-AUC 0.90 on unseen clusters.</p>
+          <div class="links">
+            <a href="https://github.com/ChristopherToromo/kenya-bank-acquisition">View code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://github.com/ChristopherToromo/kenya-job-tenure">
+          <img class="fit" src="img/kenya-job-tenure.jpg" alt="Estimated share of new hires still with their employer by years since hire: government median 9.2 years, formal private company 3.3, jua kali 1.1, domestic 0.9" width="773" height="520" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3>How long do Kenyans stay in a job?</h3>
+          <p>A survival analysis of employer tenure for 6,575 paid employees in the KNBS Kenya Continuous Household Survey 2022, treating leaving a job like customer churn. The survey only records how long people have been in their current job, so I estimated completed job lengths with a steady-state renewal method, smoothed for people rounding their start years. Half of new hires leave within about two years. Government keeps 97% past the first year, while domestic workers last under a year. Union membership, employer benefits and age predict who stays.</p>
+          <div class="result"><b>7×</b><span>longer median stay for new hires in formal jobs (7.6 years) than informal ones (1.1)</span></div>
+          <p class="tools">Python, survival analysis, survey-weighted logistic regression, cluster bootstrap, LightGBM, Streamlit.</p>
+          <div class="links">
+            <a href="https://github.com/ChristopherToromo/kenya-job-tenure">View code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
         <a class="shot" href="https://github.com/ChristopherToromo/BRAIN-TUMOR-DETECTION-USING-NEURAL-NETWORK">
           <img class="fit" src="img/brain-tumor.jpg" alt="Web app showing an uploaded MRI scan classified as a meningioma tumour" width="1400" height="648" loading="lazy" decoding="async">
         </a>
