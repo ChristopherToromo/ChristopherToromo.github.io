@@ -146,6 +146,21 @@
       <h2>Selected projects</h2>
 
       <article class="project">
+        <a class="shot" href="https://github.com/ChristopherToromo/kenya-next-best-action">
+          <img class="fit" src="img/kenya-next-best-action.jpg" alt="Expected net value against sales campaign spend: a KES 100 million budget nets about KES 131 million, and returns flatten as spend grows" width="732" height="500" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3>What should a bank do next for each customer?</h3>
+          <p>A next best action engine that brings my customer-intelligence projects together. For each of 28 million Kenyan adults in FinAccess 2024, nine calibrated propensity models feed one rule: likelihood × channel conversion × product margin − contact cost. It runs under guardrails: no credit for anyone who has defaulted or is stressed about debt (they get coaching instead), digital channels only for digitally ready customers, and no action when nothing pays. In a leave-one-out replay on unseen survey clusters, contacting everyone with the most likely product loses money, while the engine is the only policy that earns more than its contact costs.</p>
+          <div class="result"><b>0</b><span>credit offers to defaulters, down from 76 per 1,000 customers, keeping 95% of product value</span></div>
+          <p class="tools">Python, LightGBM, decision optimisation, budget allocation, offline policy evaluation, Streamlit. A KES 100M budget reaches 3.3M customers for about KES 131M net.</p>
+          <div class="links">
+            <a href="https://github.com/ChristopherToromo/kenya-next-best-action">View code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
         <a class="shot" href="https://github.com/ChristopherToromo/kenya-insurance-propensity">
           <img class="fit" src="img/kenya-insurance-profit.jpg" alt="Profit curve: contacting the top 23% of adults by propensity maximises campaign profit, versus near break-even when contacting everyone" width="715" height="500" loading="lazy" decoding="async">
         </a>
@@ -172,6 +187,51 @@
           <p class="tools">Python, LightGBM, out-of-fold scoring, survey weighting, power analysis, Streamlit. ROC-AUC 0.90 on unseen clusters.</p>
           <div class="links">
             <a href="https://github.com/ChristopherToromo/kenya-bank-acquisition">View code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://github.com/ChristopherToromo/kenya-bank-retention">
+          <img class="fit" src="img/kenya-bank-retention.jpg" alt="Why Kenyans stop using banks and SACCOs: 62% of former bank customers say it became too expensive and 27% lost income" width="938" height="410" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3>Which bank customers are about to leave, and what keeps them?</h3>
+          <p>3.6 million Kenyans, 31% of everyone who has had a bank account, no longer use it. On FinAccess 2024, I built a churn model (ROC-AUC 0.81) and a model of why people leave (cost, lost income, or product fit and trust). Each current customer then gets the retention offer with the highest expected value: a fee-free account, a dormancy grace period, a relationship call, or nothing. I say plainly that the reason model is weak, so offers lean on the national reason mix.</p>
+          <div class="result"><b>+50%</b><span>more value from matching the offer to the likely reason than from one fee-free offer for everyone at risk</span></div>
+          <p class="tools">Python, LightGBM, multinomial logistic regression, out-of-fold scoring, survey weighting, Streamlit.</p>
+          <div class="links">
+            <a href="https://github.com/ChristopherToromo/kenya-bank-retention">View code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://github.com/ChristopherToromo/kenya-financial-product-recommender">
+          <img class="fit" src="img/kenya-product-recommender.jpg" alt="Recommender comparison: the hybrid LightGBM ranker puts the hidden product in the top 3 for 81% of test adults, against 70 to 73% for simpler models" width="959" height="510" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3>What financial product should we offer next?</h3>
+          <p>A recommender for cross-selling 12 financial products in Kenya, from what each adult in FinAccess 2024 already uses and who they are. I compared popularity, segment popularity, item-item collaborative filtering and matrix factorisation with a LightGBM LambdaRank hybrid, using leave-one-out hit rate, NDCG and MRR on unseen survey clusters. The hybrid helps most for customers who use nothing beyond mobile money (cold start).</p>
+          <div class="result"><b>81%</b><span>of hidden products ranked in the top 3, against 73% for the best simple recommender</span></div>
+          <p class="tools">Python, collaborative filtering, SVD, learning to rank (LightGBM), Streamlit.</p>
+          <div class="links">
+            <a href="https://github.com/ChristopherToromo/kenya-financial-product-recommender">View code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://github.com/ChristopherToromo/kenya-financial-personas">
+          <img class="fit" src="img/kenya-financial-personas.jpg" alt="Five personas covering 28 million Kenyan adults: community borrower 6.9M, offline and left out 6.7M, stretched digital borrower 5.5M, debt-free digital saver 5.3M, salaried planner 3.7M" width="905" height="399" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3>Five money personas for Kenyan financial services</h3>
+          <p>A behavioural segmentation of FinAccess 2024: 28 yes/no behaviours (products, money habits, saving goals, digital skills) and no demographics, so the segments aren't just wealth bands in disguise. I compared k-means with a latent class model fitted by EM with survey weights, and chose five segments on bootstrap stability. Each persona comes with a playbook (needs, offer, channel, risks), and a five-question quiz places any new customer in one.</p>
+          <div class="result"><b>91%</b><span>agreement between the five-question quiz and the full model on unseen survey clusters</span></div>
+          <p class="tools">Python, latent class analysis (EM), k-means, bootstrap stability, decision trees, Streamlit.</p>
+          <div class="links">
+            <a href="https://github.com/ChristopherToromo/kenya-financial-personas">View code</a>
           </div>
         </div>
       </article>
@@ -293,7 +353,7 @@
         </div>
         <div>
           <h3>Machine learning</h3>
-          <ul><li>Regression and classification</li><li>Neural networks (TensorFlow)</li><li>Unsupervised learning</li><li>Experimentation</li></ul>
+          <ul><li>Regression and classification</li><li>Gradient boosting (LightGBM)</li><li>Survival analysis</li><li>Recommender systems and learning to rank</li><li>Segmentation (latent class, k-means)</li><li>Neural networks (TensorFlow)</li><li>Experimentation and power analysis</li></ul>
         </div>
         <div>
           <h3>Analytics and BI</h3>
